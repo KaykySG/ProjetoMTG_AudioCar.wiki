@@ -44,12 +44,14 @@ Itens que faremos controle:
 ## 4. Regras Básicas de Organização
 
 ### 4.1 Commits
-- Usar mensagens simples e claras (de preferência em inglês)
-- Começar com um verbo, ex: `Add login screen`
+- Usar mensagens simples e claras
+- Começar com um verbo, ex: `Adicionando tela de login`
 
 ### 4.2 Branches
 - `main`: código final e estável
 - `develop`: onde juntamos tudo que está sendo feito
+- `BackEnd`: onde está concentrado as alterações feitas nas apis e back-end
+- `TelaPrincipal`: onde está as alterações relacionadas as telas e front-end
 - `feature/nome-da-funcionalidade`: ex: `feature/config-sound`
 - `fix/nome-da-correção`: ex: `fix/login-error`
 
