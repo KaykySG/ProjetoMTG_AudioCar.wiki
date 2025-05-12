@@ -19,3 +19,7 @@
   - Primeiro número (1): mudança grande
   - Segundo número (1): nova funcionalidade
   - Terceiro número (0): correção pequena
+
+---
+
+[⬅️ Voltar](./3-Ferramentas-Utilizadas.md) | [🔝 Início](./Home.md) | [➡️ Próxima Seção](./5-Documentacao.md)
